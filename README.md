@@ -17,3 +17,9 @@ g++ -std=c++11 core/app.cpp -o app
 ## Project Structure
 core/   - entry point
 src/    - feature modules
+
+## Features
+login
+profile
+dashboard
+settings
