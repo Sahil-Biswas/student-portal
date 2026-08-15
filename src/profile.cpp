@@ -9,10 +9,6 @@ void editProfile() {
     cout << "Editing user profile." << endl;
 }
 
-void editProfile() {
-    cout << "Editing user profile." << endl;
-}
-
 void updateEmail() {
     cout << "Email updated." << endl;
 }
