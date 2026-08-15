@@ -2,7 +2,7 @@
 #include <string>
 using namespace std;
 
-string theme = "dark";
+string theme = "high-contrast";
 
 void printSettings() {
     cout << "Theme: " << theme << endl;
