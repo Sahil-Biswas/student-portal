@@ -8,3 +8,7 @@ void viewProfile() {
 void editProfile() {
     cout << "Editing user profile." << endl;
 }
+
+void editProfile() {
+    cout << "Editing user profile." << endl;
+}
