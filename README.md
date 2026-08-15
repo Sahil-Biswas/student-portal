@@ -11,3 +11,6 @@ cd student-portal
 ## Build
 g++ -std=c++11 core/app.cpp -o app
 
+## Run
+./app
+
