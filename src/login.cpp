@@ -4,3 +4,7 @@ using namespace std;
 void login() {
     cout << "User logged in." << endl;
 }
+
+void logout() {
+    cout << "User logged out." << endl;
+}
