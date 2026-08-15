@@ -16,3 +16,7 @@ void editProfile() {
 void updateEmail() {
     cout << "Email updated." << endl;
 }
+
+void deleteProfile() {
+    cout << "Profile deleted." << endl;
+}
