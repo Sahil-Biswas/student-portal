@@ -1,0 +1,1 @@
+A lightweight console-based student portal utility.
