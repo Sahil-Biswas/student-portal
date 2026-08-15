@@ -12,3 +12,7 @@ void editProfile() {
 void editProfile() {
     cout << "Editing user profile." << endl;
 }
+
+void updateEmail() {
+    cout << "Email updated." << endl;
+}
