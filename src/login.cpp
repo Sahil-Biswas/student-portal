@@ -1,6 +1,8 @@
 #include <iostream>
 using namespace std;
 
+long long loginAttempts;
+
 void login() {
     cout << "User logged in." << endl;
 }
