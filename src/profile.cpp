@@ -4,3 +4,7 @@ using namespace std;
 void viewProfile() {
     cout << "Viewing user profile." << endl;
 }
+
+void editProfile() {
+    cout << "Editing user profile." << endl;
+}
