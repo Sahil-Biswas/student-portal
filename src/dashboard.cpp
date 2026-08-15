@@ -8,3 +8,9 @@ void showDashboard() {
 void addWidget() {
     cout << "Widget added to dashboard." << endl;
 }
+
+int widgetCount = 0;
+
+void countWidgets() {
+    cout << "Total widgets: " << widgetCount << endl;
+}
