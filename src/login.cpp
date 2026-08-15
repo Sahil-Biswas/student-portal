@@ -8,3 +8,8 @@ void login() {
 void logout() {
     cout << "User logged out." << endl;
 }
+
+void trackAttempt() {
+    loginAttempts++;
+    cout << "Login attempt #" << loginAttempts << endl;
+}
