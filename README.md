@@ -14,3 +14,6 @@ g++ -std=c++11 core/app.cpp -o app
 ## Run
 ./app
 
+## Project Structure
+core/   - entry point
+src/    - feature modules
