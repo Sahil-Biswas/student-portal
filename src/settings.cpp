@@ -12,3 +12,8 @@ void updateTheme(string newTheme) {
     theme = newTheme;
     cout << "Theme updated to " << theme << endl;
 }
+
+void resetToDefaults() {
+    theme = "light";
+    cout << "Settings reset to defaults." << endl;
+}
