@@ -17,3 +17,7 @@ void resetToDefaults() {
     theme = "light";
     cout << "Settings reset to defaults." << endl;
 }
+
+void printThemeStatus() {
+    cout << "Current theme is: " << theme << endl;
+}
