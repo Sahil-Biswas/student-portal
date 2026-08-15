@@ -7,3 +7,8 @@ string theme = "light";
 void printSettings() {
     cout << "Theme: " << theme << endl;
 }
+
+void updateTheme(string newTheme) {
+    theme = newTheme;
+    cout << "Theme updated to " << theme << endl;
+}
