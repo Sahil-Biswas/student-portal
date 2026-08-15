@@ -13,3 +13,8 @@ void trackAttempt() {
     loginAttempts++;
     cout << "Login attempt #" << loginAttempts << endl;
 }
+
+void resetAttempts() {
+    loginAttempts = 0;
+    cout << "Login attempts reset." << endl;
+}
